@@ -45,7 +45,7 @@ Four ritual policies are compared:
 You need Python 3.9 or later.
 
 ```bash
-git clone https://github.com/<your-username>/zar-ritual-inference.git
+git clone https://github.com/AliBaselizadeh/zar-ritual-inference.git
 cd zar-ritual-inference
 python -m venv .venv
 source .venv/bin/activate          # on Windows: .venv\Scripts\activate
@@ -54,7 +54,7 @@ pip install -e .
 
 ## Usage
 
-Reproduce Table 4 and Figures 1 to 3 of the paper (about 20 seconds):
+Reproduce Table 5 and Figures 1 to 3 of the paper (about 20 seconds):
 
 ```bash
 zar-ritual
@@ -82,7 +82,7 @@ summarise("accept", dict(DEFAULT, q=0.3), n=10000, seed=2)
 
 ## Results
 
-With 10,000 simulated persons per policy (seed 1), the output matches Table 4 of the paper:
+With 10,000 simulated persons per policy (seed 1), the output matches Table 5 of the paper:
 
 | Policy | Correct identification | Songs played (mean) | First name later replaced | Departs from fixed order | Share of songs repeated | No identification |
 |---|---|---|---|---|---|---|
@@ -107,7 +107,7 @@ In all 13 settings, Verify is more accurate than Accept (by 7 to 54 percentage p
 zar-ritual-inference/
 ├── src/zar_ritual/
 │   ├── model.py         the simulation: likelihood, Bayesian update, policies, summaries
-│   ├── experiments.py   runs Table 4 and the q sweep, writes results.json
+│   ├── experiments.py   runs Table 5 and the q sweep, writes results.json
 │   ├── figures.py       Figures 1 to 3
 │   ├── sensitivity.py   one-at-a-time sensitivity analysis (results/sensitivity.csv)
 │   └── cli.py           command-line entry point (zar-ritual)
