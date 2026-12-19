@@ -1,4 +1,4 @@
-"""Run the simulations reported in Table 4 and Figure 3 of the paper."""
+"""Run the simulations reported in Table 5 and Figure 3 of the paper."""
 from __future__ import annotations
 
 import json
@@ -29,7 +29,7 @@ def save(results: dict, path: str | Path) -> Path:
 
 
 def table4(results: dict) -> str:
-    """Format the main results as a plain-text version of Table 4."""
+    """Format the main results as a plain-text version of Table 5."""
     names = {
         "accept": "Accept first name",
         "verify": "Verify claim, fixed order",
