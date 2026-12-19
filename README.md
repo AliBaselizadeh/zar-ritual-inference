@@ -45,7 +45,7 @@ Four ritual policies are compared:
 You need Python 3.9 or later.
 
 ```bash
-git clone https://github.com/AliBaselizadeh/zar-ritual-inference.git
+git clone https://github.com/<your-username>/zar-ritual-inference.git
 cd zar-ritual-inference
 python -m venv .venv
 source .venv/bin/activate          # on Windows: .venv\Scripts\activate
@@ -95,6 +95,12 @@ The sweep over `q` (seed 2) gives Figure 3A. At `q` = 0.3, Accept identifies 29%
 
 The random seeds are fixed, so a run with the default settings reproduces `results/results.json` exactly.
 
+## Sensitivity analysis
+
+`python -m zar_ritual.sensitivity` moves each parameter to a lower and a higher value, one at a time, and also tries a uniform prior (2,000 simulated persons per setting, seed 3). It writes `results/sensitivity.csv`.
+
+In all 13 settings, Verify is more accurate than Accept (by 7 to 54 percentage points), its first identification is later replaced in 8% to 65% of runs, and it never departs from the fixed song order. Choose songs for information departs from that order in 11% to 100% of runs. The qualitative pattern does not depend on the particular values chosen.
+
 ## Repository structure
 
 ```
@@ -103,6 +109,7 @@ zar-ritual-inference/
 │   ├── model.py         the simulation: likelihood, Bayesian update, policies, summaries
 │   ├── experiments.py   runs Table 4 and the q sweep, writes results.json
 │   ├── figures.py       Figures 1 to 3
+│   ├── sensitivity.py   one-at-a-time sensitivity analysis (results/sensitivity.csv)
 │   └── cli.py           command-line entry point (zar-ritual)
 ├── tests/test_model.py  checks that the likelihood is a probability distribution,
 │                        that runs are reproducible, and the qualitative pattern
