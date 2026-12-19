@@ -1,5 +1,7 @@
 # zar-ritual-inference
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25418578.svg)](https://doi.org/10.5281/zenodo.25418578)
+
 Simulation code and figures for the paper:
 
 > Baselizadeh, A., & Gharasou, M. (2026). *Whose inference? A critical review of predictive-processing accounts of spirit possession, with zar rituals in Hormozgan as a test case* [Manuscript in preparation].
@@ -132,6 +134,8 @@ pytest
 ## Citation
 
 If you use this code, please cite the paper above. Citation metadata is in `CITATION.cff`.
+
+Version 1.1.0 of this code is archived at Zenodo: [https://doi.org/10.5281/zenodo.25418578](https://doi.org/10.5281/zenodo.25418578)
 
 ## License
 
